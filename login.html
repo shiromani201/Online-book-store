@@ -1,0 +1,111 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In Page</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        a{
+            color: #c4dfe6;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1.2rem;
+            padding: 18px 121px;
+        }
+        a:hover{
+            background-color: #c4dfe6;
+            color: #013b45;
+            border-radius: 20px;
+        }
+        .login-form {
+        background: #fff;
+        width: 500px;
+        margin: 65px auto;
+        display: -webkit-box;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+                flex-direction: column;
+        border-radius: 4px;
+        box-shadow: 0 2px 25px rgba(0, 0, 0, 0.2);
+        }
+        .login-form h1 {
+        padding: 35px 35px 0 35px;
+        font-weight: 300;
+        }
+        .login-form .content {
+        padding: 35px;
+        text-align: center;
+        }
+        .login-form .input-field {
+        padding: 12px 5px;
+        }
+        .login-form .input-field input {
+        font-size: 16px;
+        display: block;
+        font-family: 'Rubik', sans-serif;
+        width: 100%;
+        padding: 10px 1px;
+        border: 0;
+        border-bottom: 1px solid #747474;
+        outline: none;
+        -webkit-transition: all .2s;
+        transition: all .2s;
+        }
+        .link{
+            color: #013b45;
+            margin: 0;padding: 0;
+        }
+        button{
+            color: #c4dfe6;
+            background-color: #013b45;
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 10px;
+            margin: 0 0 3rem 8rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="upnav" style="display: flex; background-color: #c4dfe6; border: 1px solid rgb(0, 61, 0);">
+                <div class="logo" style="padding: 1rem;"><img src="book.jpeg" alt="" width="70px"></div>
+                <div class="name" style="font-size: 3rem; color: #013b45; filter: drop-shadow(0 0 1px black); font-weight: bold; font-family: Arial, Helvetica, sans-serif; padding: .5rem 0 0 10rem;"><b>Online Store</b></div>
+            </div>
+            <div class="downnav" style="display: flex; background-color: #013b45; border: 2px solid rgb(81, 22, 0);">
+                <a href="home.html" style="text-decoration: none;">Home</a>
+                <a href="login.html" style="text-decoration: none;">Login</a>
+                <a href="registration.html" style="text-decoration: none;">Registration</a>
+                <a href="Catalogue.html" style="text-decoration: none;">Catalogue</a>
+                <a href="cart.html" style="text-decoration: none;">Cart</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="login-form">
+        <form>
+          <h1>Login</h1>
+          <div class="content">
+            <div class="input-field">
+              <input type="username" placeholder="Username" autocomplete="nope">
+            </div>
+            <div class="input-field">
+              <input type="password" placeholder="Password" autocomplete="new-password">
+            </div>
+            <a class="link">Forgot Your Password?</a>
+          </div>
+          <div class="action">
+            <button>Login</button>
+            <button>Reset</button>
+          </div>
+        </form>
+    </div>
+
+    <footer style="background-color: #013b45; color: #c4dfe6; font: 0.8em sans-serif; padding: 10px; text-align: center;">
+        &copy;Copyright
+    </footer>
+</body>
+</html>

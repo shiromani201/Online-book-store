@@ -1,0 +1,151 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        a{
+            color: #c4dfe6;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1.2rem;
+            padding: 18px 121px;
+        }
+        a:hover{
+            background-color: #c4dfe6;
+            color: #013b45;
+            border-radius: 20px;
+        }
+        .login-form {
+        background: #fff;
+        width: 500px;
+        margin: 65px auto;
+        display: -webkit-box;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+                flex-direction: column;
+        border-radius: 4px;
+        box-shadow: 0 2px 25px rgba(0, 0, 0, 0.2);
+        }
+        .login-form h1 {
+        padding: 35px 35px 0 35px;
+        font-weight: 300;
+        }
+        .login-form .content {
+        padding: 35px;
+        text-align: center;
+        }
+        .login-form .input-field {
+        padding: 12px 5px;
+        }
+        .login-form .input-field input {
+        font-size: 16px;
+        display: block;
+        font-family: 'Rubik', sans-serif;
+        width: 100%;
+        padding: 10px 1px;
+        border: 0;
+        border-bottom: 1px solid #747474;
+        outline: none;
+        -webkit-transition: all .2s;
+        transition: all .2s;
+        }
+        .link{
+            color: #013b45;
+            margin: 0;padding: 0;
+        }
+        button{
+            color: #c4dfe6;
+            background-color: #013b45;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 10px;
+            margin: 0 0 3rem 2rem;
+        }
+        .language input{
+            margin: 1rem .5rem;
+        }
+        .gender input{
+            margin: 1rem .5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="upnav" style="display: flex; background-color: #c4dfe6; border: 1px solid rgb(0, 61, 0);">
+                <div class="logo" style="padding: 1rem;"><img src="book.jpeg" alt="" width="70px"></div>
+                <div class="name" style="font-size: 3rem; color: #013b45; filter: drop-shadow(0 0 1px black); font-weight: bold; font-family: Arial, Helvetica, sans-serif; padding: .5rem 0 0 10rem;"><b>Online Store</b></div>
+            </div>
+            <div class="downnav" style="display: flex; background-color: #013b45; border: 2px solid rgb(81, 22, 0);">
+                <a href="home.html" style="text-decoration: none;">Home</a>
+                <a href="login.html" style="text-decoration: none;">Login</a>
+                <a href="registration.html" style="text-decoration: none;">Registration</a>
+                <a href="Catalogue.html" style="text-decoration: none;">Catalogue</a>
+                <a href="cart.html" style="text-decoration: none;">Cart</a>
+            </div>
+        </div>
+    </nav>
+    <div class="login-form">
+        <form>
+          <h1>Register Now</h1>
+          <div class="content">
+            <div class="input-field">
+                <input type="name" placeholder="Full Name" autocomplete="nope">
+            </div>
+            <div class="input-field">
+                <input type="email" placeholder="Email" autocomplete="nope">
+            </div>
+            <div class="input-field">
+                <input type="password" placeholder="Password" autocomplete="new-password">
+            </div>
+            <div class="input-field">
+                <input type="contact" placeholder="Contact Number" autocomplete="nope">
+            </div>
+            <div class="input-field">
+                <input type="date" name="DOB" placeholder="Date of Birth">
+            </div>
+            <div class="input-field">
+                <input type="address" placeholder="Communitcaion Address">
+            </div>
+            <div class="gender" style="margin: 0;">
+                <b>Gender : </b><input type="radio" name="type" value="1" checked>&nbsp;Male
+                <input type="radio" name="type" value="2">&nbsp;Female
+            </div>
+            <div class="language">
+                <b>Language : </b><input type="checkbox" name="language" value="1">&nbsp;English
+                <input type="checkbox" name="language" value="2">&nbsp;Hindi
+                <input type="checkbox" name="language" value="3">&nbsp;Telugu
+                <input type="checkbox" name="language" value="4">&nbsp;Tamil
+            </div>
+          </div>
+          <div class="action">
+            <button>Sign up</button>
+          </div>
+        </form>
+    </div>
+    <!-- <div>
+        <b>Full Name : <input type="name" placeholder="Full Name"></b><br>
+        <b>Email : <input type="email" placeholder="Email"></b><br>
+        <b>Password : <input type="password" placeholder="Enter Your Desired Password"></b><br>
+        <b>Contact No. : <input type="phone" placeholder="Contact Number"></b><br>
+        <b>Gender : </b><input type="radio" name="type" value="1" checked>Male
+        <input type="radio" name="type" value="2">Female<br>
+        <b>Date of Birth : <input type="date" name="DOB"></b><br>
+        <b>Language : </b><input type="checkbox" name="language" value="1">English
+        <input type="checkbox" name="language" value="2">Hindi
+        <input type="checkbox" name="language" value="3">Telugu
+        <input type="checkbox" name="language" value="4">Tamil
+        <br>
+        <b>Address : <input type="address" placeholder="Communitcaion Address"></b><br>
+    </div> -->
+
+    <footer style="background-color: #013b45; color: #c4dfe6; font: 0.8em sans-serif; padding: 10px; text-align: center;">
+        &copy;Copyright
+    </footer>
+</body>
+</html>
